@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f5f5dc;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cookie-button {
+    font-size: 60px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+.cookie-button:hover {
+    transform: scale(1.1);
+}
+
+.stats {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.shop {
+    text-align: left;
+}
+
+.shop-item {
+    margin: 10px 0;
+    padding: 10px;
+    background: #fff9e6;
+    border-radius: 5px;
+}
+
+.shop-item button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.shop-item button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}
